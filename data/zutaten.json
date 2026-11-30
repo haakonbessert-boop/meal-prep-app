@@ -106,8 +106,8 @@
   "name": "Kidneybohnen",
   "abteilung": "Konserven & Trocken",
   "packung": {
-   "einheit": "Dose 400 g",
-   "menge": 240
+   "einheit": "Dose 400 g (255 g abgetropft)",
+   "menge": 255
   },
   "naehrwerte": {
    "basis": "100 g",
@@ -317,7 +317,7 @@
   "name": "Mais (Dose)",
   "abteilung": "Konserven & Trocken",
   "packung": {
-   "einheit": "Dose 285 g",
+   "einheit": "Dose 340 g (285 g abgetropft)",
    "menge": 285
   },
   "naehrwerte": {
